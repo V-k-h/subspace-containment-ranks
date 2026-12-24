@@ -24,7 +24,7 @@ def atom_span(s, c):
 controls = []
 for s, c, want in ((6, 2, 5), (6, 3, 254), (7, 3, 308), (7, 4, 2808)):
     controls.append(atom_span(s, c)[2] == want)
-check(all(controls), "Sections 1.3, 4.2: control blocks b_(3,2,6) = 5, b_(3,3,6) = 254, "
+check(all(controls), "Sections 1, 4.2: control blocks b_(3,2,6) = 5, b_(3,3,6) = 254, "
       "b_(3,3,7) = 308, b_(3,4,7) = 2808")
 norb, nsub, rank = atom_span(8, 4)
 check(norb == 35135 and rank == 6263,
